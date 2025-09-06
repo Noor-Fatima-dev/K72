@@ -69,42 +69,42 @@ const Agence = () => {
       }
     })
     tl.from('#leftText1', {
-      x: '100%',
+      x: '50%',
       opacity: 0,
       scrollTrigger: {
         trigger: '#leftText1',
-        start: isMobile ? "top 80%" : 'top 50%',
-        end: isMobile ? "top 60%" : 'top 30%',
+        start: "top 80%",
+        end: "top 60%",
         scrub: 3,
       }
     })
     tl.from('#rightText1', {
-      x: '-100%',
+      x: '-50%',
       opacity: 0,
       scrollTrigger: {
         trigger: '#leftText1',
-        start: isMobile ? "top 80%" : 'top 50%',
-        end: isMobile ? "top 60%" : 'top 30%',
+        start: "top 80%",
+        end: "top 60%",
         scrub: 3,
       }
     })
     tl.from('#leftText2', {
-      x: '100%',
+      x: '50%',
       opacity: 0,
       scrollTrigger: {
         trigger: '#leftText2',
-        start: isMobile ? "top 80%" : 'top 50%',
-        end: isMobile ? "top 60%" : 'top 30%',
+        start: "top 80%",
+        end: "top 60%",
         scrub: 3,
       }
     })
     tl.from('#rightText2', {
-      x: '-100%',
+      x: '-50%',
       opacity: 0,
       scrollTrigger: {
         trigger: '#leftText2',
-        start: isMobile ? "top 80%" : 'top 50%',
-        end: isMobile ? "top 60%" : 'top 30%',
+        start: "top 80%",
+        end: "top 60%",
         scrub: 3,
       }
     })
@@ -140,11 +140,11 @@ const Agence = () => {
       </div>
       <div id='blackPg' className='section2 w-screen mt-50 relative'>
         <div className='flex flex-col justify-center items-center'>
-          <img className='md:w-[30vw] w-[80vw] rounded-[30px] top-0 sticky z-2' src="https://k72.ca/uploads/teamMembers/Claire_640X960-640x960.jpg" alt="" />
-          <img className='md:w-[30vw] w-[80vw] rounded-[30px] top-0 sticky z-2' src="https://k72.ca/uploads/teamMembers/HugoJoseph_640X960-640x960.jpg" alt="" />
-          <img className='filter brightness-60 w-[100vw] rounded-[30px] top-0 sticky z-2' src="https://k72.ca/uploads/caseStudies/LAMAJEURE_-_Son_sur_mesure/chalaxeur-thumbnail_img-1280x960.jpg" alt="" />
-          <img className='filter brightness-50 w-screen rounded-[30px] top-0 sticky z-2' src="https://k72.ca/uploads/caseStudies/CRISIS24/crisis24_behance_1920X1200_cartes-1280x960.jpg" alt="" />
-          <div className='h-[80vh] rounded-[30px] w-screen bg-black z-4 flex md:flex-row flex-col justify-between md:items-top pb-5 '>
+          <img className='md:w-[30vw] w-[80vw] rounded-[30px] top-0 sticky z-2' src="/images/Claire.jpg" alt="" />
+          <img className='md:w-[30vw] w-[80vw] rounded-[30px] top-0 sticky z-2' src="/images/HugoJoseph.jpg" alt="" />
+          <img className='filter brightness-60 w-[98vw] rounded-[30px] top-0 sticky z-2' src="/proImages/chalaxeur-thumbnail_img-1280x960.jpg" alt="" />
+          <img className='filter brightness-50 w-[98vw] rounded-[30px] top-0 sticky z-2' src="/proImages/crisis24_behance_1920X1200_cartes-1280x960.jpg" alt="" />
+          <div className='h-[80vh] rounded-[30px] w-[98vw] bg-black z-4 flex md:flex-row flex-col justify-between md:items-top pb-5 '>
             <div className='flex gap-1 ml-3 md:text-[5vw] text-3xl'>
               <h1 className='md:h-25 h-10 md:w-40 w-20 px-5 md:pt-0 pt-3 text-white font-[font2] mt-10 md:border-4 border-2 border-white hover:text-lime-300 hover:border-lime-300 cursor-pointer rounded-full md:px-10 leading-[6.5vw] uppercase'>fb</h1>
               <h1 className='md:h-25 h-10 md:w-40 w-20 px-5 md:pt-0 pt-3 text-white font-[font2] mt-10 md:border-4 border-2 border-white hover:text-lime-300 hover:border-lime-300 cursor-pointer rounded-full md:px-10 leading-[6.5vw] uppercase'>ig</h1>
@@ -152,19 +152,19 @@ const Agence = () => {
               <h1 className='md:h-25 h-10 md:w-40 w-20 px-5 md:pt-0 pt-3 text-white font-[font2] mt-10 md:border-4 border-2 border-white hover:text-lime-300 hover:border-lime-300 cursor-pointer rounded-full md:px-10 leading-[6.5vw] uppercase'>be</h1>
 
               </div>
-              <h1 className='md:h-25 h-10 text-white text-center font-[font2] md:mt-10 md:mr-5 mr-20 md:ml-0 ml-20 md:text-[5vw] text-3xl md:border-4 border-2 border-white hover:text-lime-300 hover:border-lime-300 cursor-pointer rounded-full px-10 leading-[6.5vw] uppercase'>Contact</h1>
+              <h1 className='md:h-25 h-10 text-white text-center font-[font2] md:mt-10 md:mr-5 mr-20 md:ml-0 ml-20 md:text-[5vw] text-3xl md:border-4 border-2 border-white hover:text-lime-300 hover:border-lime-300 cursor-pointer rounded-full md:px-10 uppercase'>Contact</h1>
           </div>
    <div className="font-[font2] w-full flex flex-col md:flex-row justify-center items-center gap-6 absolute top-1/10 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20">
   <h1 id="leftText1" className="text-lime-400 text-4xl md:text-7xl font-bold uppercase">
     Claire
   </h1>
-  <h1 id="rightText1" className="text-lime-400 text-4xl md:text-7xl font-bold uppercase">
+  <h1 id="rightText1" className="text-lime-400 text-4xl md:text-[8rem] font-bold uppercase">
     Robert
   </h1>
 </div>
 
 <div className="font-[font2] w-full flex flex-col md:flex-row justify-center items-center gap-6 absolute top-1/4 left-1/2 -translate-x-1/2 z-20">
-  <h1 id="leftText2" className="text-lime-400 text-4xl md:text-7xl font-bold uppercase">
+  <h1 id="leftText2" className="text-lime-400 text-4xl md:text-[8rem] font-bold uppercase">
     Hugo
   </h1>
   <h1 id="rightText2" className="text-lime-400 text-4xl md:text-7xl font-bold uppercase">
@@ -172,11 +172,11 @@ const Agence = () => {
   </h1>
 </div>
 
-<div className="absolute w-full flex justify-center top-[45%] z-20">
+<div className="absolute w-full flex justify-center md:top-[45%] top-[50%] z-20">
   <h1 className="text-white text-4xl md:text-7xl font-bold text-center">Lamajeure</h1>
 </div>
 
-<div className="absolute w-full flex justify-center top-[70%] z-20">
+<div className="absolute w-full flex justify-center md:top-[70%] top-[62%] z-20">
   <h1 className="text-white text-4xl md:text-7xl font-bold text-center">Crisis24</h1>
 </div>
 

@@ -4,25 +4,27 @@ import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/all'
 
 
+
 const Projects = () => {
 
   const projects = [{
-    image1: 'https://k72.ca/uploads/caseStudies/PJC/Thumbnails/PJC_SiteK72_Thumbnail_1280x960-1280x960.jpg',
-    image2: 'https://k72.ca/uploads/caseStudies/WIDESCAPE/WS---K72.ca---Thumbnail-1280x960.jpg'
+    image1: '/proImages/PJC_SiteK72_Thumbnail_1280x960-1280x960.jpg',
+    image2: '/proImages/WS---K72.ca---Thumbnail-1280x960.jpg'
   }, {
-    image1: 'https://k72.ca/uploads/caseStudies/OKA/OKA_thumbnail-1280x960.jpg',
-    image2: 'https://k72.ca/uploads/caseStudies/Opto/thumbnailimage_opto-1280x960.jpg'
+    image1: '/proImages/OKA_thumbnail-1280x960.jpg',
+    image2: '/proImages/thumbnailimage_opto-1280x960.jpg'
   }, {
-    image1: 'https://k72.ca/uploads/caseStudies/LAMAJEURE_-_Son_sur_mesure/chalaxeur-thumbnail_img-1280x960.jpg',
-    image2: 'https://k72.ca/uploads/caseStudies/SHELTON/thumbnailimage_shelton-1280x960.jpg'
-  }]
+    image1: '/proImages/BEST_site_menu_Thumbnail-1280x960.jpg',
+    image2: '/proImages/CF_thumbnail-1280x960.jpg'
+  }
+]
 
 
   gsap.registerPlugin(ScrollTrigger)
 
   useGSAP(function () {
     gsap.from('.hero', {
-      height: '100px',
+      height: '150px',
       stagger: {
         amount: 1
       },
@@ -38,13 +40,13 @@ const Projects = () => {
   return (
     
   <div>
-      <div className='lg:p-4 p-2 mb-[5vh]'>
+      <div className='lg:p-4 p-2 mb-[50vh]'>
         <div className=' pt-[45vh]'>
           <h2 className='font-[font2] lg:text-[9.5vw] text-7xl uppercase'>Projets</h2>
         </div>
-        <div className='-lg:mt-20 lol'>
+        <div className='lg:mt-20 lol'>
           {projects.map(function (elem, idx) {
-            return <div key={idx} className='hero w-full lg:h-[850px] mb-4 flex lg:flex-row flex-col lg:gap-4 gap-2'>
+            return <div key={idx} className='hero w-full mb-4 flex lg:flex-row flex-col lg:gap-4 gap-2'>
               <ProjectCard image1={elem.image1} image2={elem.image2} />
             </div>
           })}

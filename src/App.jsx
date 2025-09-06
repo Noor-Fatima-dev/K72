@@ -1,15 +1,28 @@
-import React, { useRef } from 'react'
+import React, { useRef, useEffect } from 'react'
 import { Routes, Route } from 'react-router-dom'
 import Home from './pages/Home'
 import Agence from './pages/Agence'
 import Projects from './pages/Projects'
 import Navbar from './components/Navigation/Navbar'
 import FullScreenNav from './components/Navigation/FullScreenNav'
+import { ReactLenis } from 'lenis/react'
 
-
-const App = () => {
+function App() {
+  const lenisRef = useRef()
+  
+  useEffect(() => {
+    function update(time) {
+      lenisRef.current?.lenis?.raf(time)
+    }
+  
+    const rafId = requestAnimationFrame(update)
+  
+    return () => cancelAnimationFrame(rafId)
+  }, [])
+  
   return (
     <div>
+      <ReactLenis root options={{ autoRaf: false }} ref={lenisRef} />
       <Navbar />
       <FullScreenNav />
       <Routes>
